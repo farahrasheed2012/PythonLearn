@@ -1,0 +1,340 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		PLB001 /* PythonLearnApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = PLF001 /* PythonLearnApp.swift */; };
+		PLB002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = PLF002 /* ContentView.swift */; };
+		PLB003 /* AppLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = PLF003 /* AppLayout.swift */; };
+		PLB004 /* Lesson.swift in Sources */ = {isa = PBXBuildFile; fileRef = PLF004 /* Lesson.swift */; };
+		PLB005 /* Challenge.swift in Sources */ = {isa = PBXBuildFile; fileRef = PLF005 /* Challenge.swift */; };
+		PLB006 /* ProgressStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = PLF006 /* ProgressStore.swift */; };
+		PLB007 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = PLF007 /* SettingsStore.swift */; };
+		PLB008 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = PLF008 /* HomeView.swift */; };
+		PLB009 /* LessonsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = PLF009 /* LessonsView.swift */; };
+		PLB00A /* LessonDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = PLF00A /* LessonDetailView.swift */; };
+		PLB00B /* ChallengesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = PLF00B /* ChallengesView.swift */; };
+		PLB00C /* ChallengeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = PLF00C /* ChallengeDetailView.swift */; };
+		PLB00D /* ProgressTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = PLF00D /* ProgressTabView.swift */; };
+		PLB00E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = PLF00E /* SettingsView.swift */; };
+		PLB00F /* LessonData.swift in Sources */ = {isa = PBXBuildFile; fileRef = PLF00F /* LessonData.swift */; };
+		PLB010 /* ChallengeData.swift in Sources */ = {isa = PBXBuildFile; fileRef = PLF010 /* ChallengeData.swift */; };
+		PLB011 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = PLF011 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		PLAPP /* PythonLearn.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PythonLearn.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		PLF001 /* PythonLearnApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PythonLearnApp.swift; sourceTree = "<group>"; };
+		PLF002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		PLF003 /* AppLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLayout.swift; sourceTree = "<group>"; };
+		PLF004 /* Lesson.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lesson.swift; sourceTree = "<group>"; };
+		PLF005 /* Challenge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Challenge.swift; sourceTree = "<group>"; };
+		PLF006 /* ProgressStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressStore.swift; sourceTree = "<group>"; };
+		PLF007 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		PLF008 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		PLF009 /* LessonsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonsView.swift; sourceTree = "<group>"; };
+		PLF00A /* LessonDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonDetailView.swift; sourceTree = "<group>"; };
+		PLF00B /* ChallengesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengesView.swift; sourceTree = "<group>"; };
+		PLF00C /* ChallengeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengeDetailView.swift; sourceTree = "<group>"; };
+		PLF00D /* ProgressTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressTabView.swift; sourceTree = "<group>"; };
+		PLF00E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		PLF00F /* LessonData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonData.swift; sourceTree = "<group>"; };
+		PLF010 /* ChallengeData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengeData.swift; sourceTree = "<group>"; };
+		PLF011 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		PLF012 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		PLFram /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		PLG001 = {
+			isa = PBXGroup;
+			children = (
+				PLG002 /* PythonLearn */,
+				PLG007 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		PLG002 /* PythonLearn */ = {
+			isa = PBXGroup;
+			children = (
+				PLG003 /* App */,
+				PLG004 /* Models */,
+				PLG005 /* Views */,
+				PLG006 /* Data */,
+				PLF011 /* Assets.xcassets */,
+				PLF012 /* Info.plist */,
+			);
+			path = PythonLearn;
+			sourceTree = "<group>";
+		};
+		PLG003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				PLF001 /* PythonLearnApp.swift */,
+				PLF002 /* ContentView.swift */,
+				PLF003 /* AppLayout.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		PLG004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				PLF004 /* Lesson.swift */,
+				PLF005 /* Challenge.swift */,
+				PLF006 /* ProgressStore.swift */,
+				PLF007 /* SettingsStore.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		PLG005 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				PLF008 /* HomeView.swift */,
+				PLF009 /* LessonsView.swift */,
+				PLF00A /* LessonDetailView.swift */,
+				PLF00B /* ChallengesView.swift */,
+				PLF00C /* ChallengeDetailView.swift */,
+				PLF00D /* ProgressTabView.swift */,
+				PLF00E /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		PLG006 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				PLF00F /* LessonData.swift */,
+				PLF010 /* ChallengeData.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		PLG007 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				PLAPP /* PythonLearn.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		PLT001 /* PythonLearn */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = PLCList2 /* Build configuration list for PBXNativeTarget "PythonLearn" */;
+			buildPhases = (
+				PLE001 /* Sources */,
+				PLFram /* Frameworks */,
+				PLE002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PythonLearn;
+			productName = PythonLearn;
+			productReference = PLAPP /* PythonLearn.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PLP001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = PLCList1 /* Build configuration list for PBXProject "PythonLearn" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = PLG001;
+			productRefGroup = PLG007 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				PLT001 /* PythonLearn */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		PLE002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				PLB011 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		PLE001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				PLB001 /* PythonLearnApp.swift in Sources */,
+				PLB002 /* ContentView.swift in Sources */,
+				PLB003 /* AppLayout.swift in Sources */,
+				PLB004 /* Lesson.swift in Sources */,
+				PLB005 /* Challenge.swift in Sources */,
+				PLB006 /* ProgressStore.swift in Sources */,
+				PLB007 /* SettingsStore.swift in Sources */,
+				PLB008 /* HomeView.swift in Sources */,
+				PLB009 /* LessonsView.swift in Sources */,
+				PLB00A /* LessonDetailView.swift in Sources */,
+				PLB00B /* ChallengesView.swift in Sources */,
+				PLB00C /* ChallengeDetailView.swift in Sources */,
+				PLB00D /* ProgressTabView.swift in Sources */,
+				PLB00E /* SettingsView.swift in Sources */,
+				PLB00F /* LessonData.swift in Sources */,
+				PLB010 /* ChallengeData.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		PLC101 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		PLC102 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		PLC201 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YTY564XJWX;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PythonLearn/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pythonlearn.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		PLC202 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YTY564XJWX;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PythonLearn/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pythonlearn.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		PLCList1 /* Build configuration list for PBXProject "PythonLearn" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				PLC101 /* Debug */,
+				PLC102 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		PLCList2 /* Build configuration list for PBXNativeTarget "PythonLearn" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				PLC201 /* Debug */,
+				PLC202 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PLP001 /* Project object */;
+}
